@@ -9,15 +9,11 @@
 ```c
 #include <stdio.h>
 #include <math.h>
-
-// 18
-
 int calculate(TFun prtf, double* x, int n);
 int homework();
 
 int main() {
     setlocale(LC_ALL, "RUS");
-    //task_1();
     homework();
     return 0;
 }
@@ -75,10 +71,10 @@ int calculate(TFun prtf, double* x, int n) {
 
         if (y > 0)
             pos = 1;
-```
         if (y < 0)
             neg = 1;
     }
 
     return pos && neg;
 }
+```
